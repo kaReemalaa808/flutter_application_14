@@ -90,7 +90,7 @@ class _TaskatyHomeState extends State<TaskatyHome> {
                     mainAxisAlignment: MainAxisAlignment.center,
                     children: [
                       Lottie.asset(
-                        'Turkey Power Walk.json',
+                        'animations/Turkey Power Walk.json',
                         width: 220,
                         height: 220,
                         errorBuilder: (context, error, stackTrace) {
